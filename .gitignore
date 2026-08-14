@@ -1,0 +1,38 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+gguf-venv/
+.env
+.venv/
+
+# Hugging Face / model cache
+.cache/
+hf_cache/
+**/.cache/
+
+# llama.cpp source/build
+llama.cpp/
+build/
+
+# Large model files
+*.gguf
+*.bin
+*.safetensors
+
+# LoRA / training artifacts
+qwen-health-lora/
+qwen-health-merged/
+
+# Logs
+*.log
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+"@ | Set-Content .gitignore
