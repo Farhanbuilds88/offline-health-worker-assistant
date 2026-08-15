@@ -1,0 +1,26 @@
+GB HEALTH ASSISTANT — MOCK DATA
+This dataset is synthetic and created only for development/testing.
+
+Region: Hunza
+Common Condition: Acute respiratory symptoms
+Typical Symptoms: cough, sore throat, mild fever
+Available Resources: basic first-aid supplies, oral rehydration solution, thermometer
+General Guidance: Assess temperature, breathing difficulty, hydration status, and severity. Refer severe breathing difficulty to a healthcare facility.
+
+Region: Skardu
+Common Condition: Dehydration
+Typical Symptoms: thirst, weakness, dry mouth, dizziness
+Available Resources: oral rehydration solution, clean drinking water, thermometer
+General Guidance: Assess hydration status and vital signs. Encourage appropriate fluid intake when the person can safely drink. Refer severe cases for medical evaluation.
+
+Region: Gilgit
+Common Condition: Minor cuts and wounds
+Typical Symptoms: superficial bleeding, pain, skin injury
+Available Resources: clean water, sterile gauze, bandages, gloves
+General Guidance: Use appropriate basic wound-care procedures and assess the wound for severity. Refer deep or heavily bleeding wounds for professional medical care.
+
+Region: Ghizer
+Common Condition: Diarrheal illness
+Typical Symptoms: loose stools, weakness, abdominal discomfort
+Available Resources: oral rehydration solution, clean water, thermometer
+General Guidance: Assess hydration and severity. Monitor for signs of significant dehydration and refer severe cases for medical evaluation.

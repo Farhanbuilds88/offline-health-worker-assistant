@@ -31,3 +31,26 @@ The local environment was prepared for:
 - Preparing the model for healthcare-specific customization
 
 Further development will focus on adapting the selected model to the requirements of the offline health-worker assistant.
+
+## Model Fine-Tuning — 15 August 2026
+
+### Mock Healthcare Dataset
+
+A small mock healthcare dataset was created to simulate project-specific healthcare information for regions of Gilgit-Baltistan.
+
+The dataset contains information such as:
+
+- Region
+- Common conditions
+- Typical symptoms
+- Available healthcare resources
+
+### LoRA Fine-Tuning
+
+The selected Qwen2.5-0.5B-Instruct model was fine-tuned using **LoRA (Low-Rank Adaptation)** to evaluate whether the lightweight model could be adapted to the requirements of the offline health-worker assistant.
+
+The training data was prepared in JSONL format and used to train the model with a lightweight parameter-efficient fine-tuning approach.
+
+### Model Evaluation
+
+The fine-tuned model was tested and its responses were compared with the original base Qwen2.5-0.5B model to evaluate the effect of the fine-tuning process.
