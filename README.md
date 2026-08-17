@@ -54,3 +54,19 @@ The training data was prepared in JSONL format and used to train the model with 
 ### Model Evaluation
 
 The fine-tuned model was tested and its responses were compared with the original base Qwen2.5-0.5B model to evaluate the effect of the fine-tuning process.
+
+## Model Merging and GGUF Conversion — 16–17 August 2026
+
+### LoRA Model Merging
+
+The trained LoRA adapter was merged with the original Qwen2.5-0.5B-Instruct base model to create a standalone fine-tuned model.
+
+### GGUF Conversion
+
+The merged model was converted from the Hugging Face format to **GGUF** using `llama.cpp`.
+
+An F16 GGUF model was generated as an intermediate format before quantization.
+
+### Model Preparation
+
+The resulting F16 GGUF model was prepared for further compression through quantization and integration with Ollama for fully offline inference.
