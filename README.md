@@ -70,3 +70,23 @@ An F16 GGUF model was generated as an intermediate format before quantization.
 ### Model Preparation
 
 The resulting F16 GGUF model was prepared for further compression through quantization and integration with Ollama for fully offline inference.
+
+## Quantization and Offline Ollama Deployment — 18 August 2026
+
+### Model Quantization
+
+The F16 GGUF model was quantized to **Q4_K_M** to reduce model size and memory requirements while maintaining suitable response quality.
+
+The quantized model was approximately 398 MB, making it more practical for local offline deployment.
+
+### Ollama Integration
+
+The quantized GGUF model was integrated with **Ollama** for local inference.
+
+A custom `Modelfile` was created to configure the model as an offline health-worker assistant and provide project-specific Gilgit-Baltistan healthcare information.
+
+### Offline Assistant
+
+The assistant was tested locally using Ollama and configured to provide responses based on the available project data.
+
+The system was designed to operate without requiring an external API or internet connection during inference.
